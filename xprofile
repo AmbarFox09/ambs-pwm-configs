@@ -1,0 +1,5 @@
+feh --bg-scale Wallpapers/complex.jpg &
+wmcpuload &
+wmmemload &
+wmclockmon &
+wmix &
